@@ -1,0 +1,24 @@
+@startuml foodSystemDiagram
+
+class Food {
+  - name : String
+  - price : Number
+  - {static}availableMeals : Number
+  + constructor(name, price)
+  + {static} restock() : void
+  + orderFood() : void
+}
+
+class customer {
+  - name : String
+  - id : String
+  - {static}totalcustomer : Number
+  + constructor(name, id)
+  + register() : void
+  + placeorder() : void
+}
+
+customer --> Food : places
+
+
+@enduml
